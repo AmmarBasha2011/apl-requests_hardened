@@ -1,0 +1,20 @@
+{
+  "name": "requests_hardened",
+  "package": "requests-hardened",
+  "version": "1.0.0",
+  "title": "مكتبة requests_hardened — مكتبة requests_hardened للغة APL للغة APL",
+  "description": "مكتبة requests_hardened للغة APL. كلمات عربية للغة APL تلف حزمة requests_hardened.",
+  "entry": "requests_hardened_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "requests-hardened"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "requests_hardened"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-requests_hardened"
+}
