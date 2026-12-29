@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة requests_hardened للغة APL
 
 مكتبة requests_hardened للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `requests_hardened`.
